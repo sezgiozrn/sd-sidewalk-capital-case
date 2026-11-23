@@ -29,7 +29,7 @@ sensitivity analysis) · TO VERIFY / TO SOURCE (blocks the memo until resolved).
 | B5 | Ramping capacity unit cost | 4 rampers + equipment = $900K (FY24) | SOURCED | GJ24 — the cheap-mitigation option's price tag |
 | B6 | Sidewalk KPI: repaired sq ft | Goal 820K sq ft/yr; actual avg <89K (~11%) | SOURCED | GJ24, citing FY24 Adopted Budget KPIs |
 | B7 | Earlier backlog cost estimates | $57.2M (2019, VoSD) / ~$100M (2019, staff memo) / $185M (2024, weak secondary) | SOURCED / SOURCED-WEAK | Use as unit-cost scenario spread, not an average |
-| B8 | D2/D7 open sidewalk backlog (own analysis) | 14,786 open citywide, 1,091-day median age, 82% >1yr | SOURCED | Getitdone-teardown repo |
+| B8 | D2/D7 open sidewalk backlog (own analysis) | 14,786 open citywide, 1,091-day median age, 82% >1yr | SOURCED | [sd-311-dedup-eval](https://github.com/sezgiozrn/sd-311-dedup-eval) repo |
 | B9 | Concrete sidewalk useful life | 50–75 years | SOURCED | GJ24 |
 
 ## 3. Funding need vs. actual (variance series)
@@ -97,7 +97,7 @@ Sources: LA Controller audit "Repairing L.A.'s Broken Sidewalk Strategy"
 - IBA Report 15-13 (2015): https://www.sandiego.gov/sites/default/files/15_13_150415.pdf
 - FY25–29 Capital Outlook: https://www.sandiego.gov/sites/default/files/2024-01/fy-25-29-five-year-capital-infrastructure-planning-outlook.pdf
 - City Attorney ML-2013-16: https://docs.sandiego.gov/memooflaw/ML-2013-16.pdf
-- Own prior analysis: https://github.com/sezgiozrn/Getitdone-teardown
+- Own prior analysis: https://github.com/sezgiozrn/sd-311-dedup-eval
 
 ## 7b. Source links (round 2)
 
