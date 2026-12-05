@@ -17,6 +17,7 @@ sensitivity analysis) · TO VERIFY / TO SOURCE (blocks the memo until resolved).
 | L4 | Severity tail: single 2017 bike settlement | $4.85M | SOURCED | NBC 7 San Diego (2019) — severity is a distribution with a fat tail, not a mean |
 | L5 | Claims geography: 5 ZIPs = 45% of claim count | Downtown, Pacific Beach, Hillcrest, La Jolla, North Park | SOURCED | GJ24 — claims density ≠ backlog-age density (D2/D7); targeting is a scenario axis |
 | L6 | City liable regardless of repair responsibility; constructive notice suffices (Gov Code §835) | — | SOURCED | GJ24, citing City Attorney 2013 Memorandum of Law ML-2013-16 |
+| L7 | Average sidewalk injury claim, past 10 years (City, Nov 2026) | $46,000 | SOURCED, not used in base case | City of San Diego press release, Nov 17, 2026. Below L2: swapping it in shrinks avoided-claims benefits and makes both NPVs more negative, so keeping L2 leaves the base case tilted toward the "pays for itself" claim |
 
 ## 2. Backlog, capacity & repair cost
 
@@ -108,3 +109,7 @@ Sources: LA Controller audit "Repairing L.A.'s Broken Sidewalk Strategy"
 - OMB A-94 Appendix C (rates): https://www.whitehouse.gov/wp-content/uploads/2023/12/CircularA-94AppendixC.pdf
 - SANDAG 2025 Regional Plan, Appendix H (escalation methodology): https://www.sandag.org/2025rpappendixh
 - CA DGS CCCI (index tables): https://www.dgs.ca.gov/RESD/Resources/Page-Content/Real-Estate-Services-Division-Resources-List-Folder/DGS-California-Construction-Cost-Index-CCCI
+
+## 7c. Source links (Nov 2026 update)
+
+- City of San Diego, "City Expands Sidewalk Repair Program" (Nov 17, 2026): https://www.sandiego.gov/sites/default/files/2026-11/2026-11-17-city-of-san-diego-expands-sidewalk-repair-program-helping-many-property-owners-save-thousands.pdf
